@@ -58,7 +58,7 @@ const gameOver = (status) => {
   if (status === 'win') {
     startButton.innerHTML = 'You win! Play again?';
   } else {
-    startButton.innerHTML = 'Game over! Play again?';
+    startButton.innerHTML = 'Almost never happened! Play again?';
   }
   currentlyPlaying = false;
 };
